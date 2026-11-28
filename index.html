@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Adaptive Home — an AI-assisted household routine management prototype.">
+  <title>Adaptive Home | Smart Living, in Sync</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="Adaptive Home home"><span class="brand-mark">A</span><span>adaptive<span class="brand-light">home</span></span></a>
+      <div class="workspace-label">HOUSEHOLD SPACE</div>
+      <div class="home-switch"><span class="home-icon">⌂</span><span><b>Maple Residence</b><small>3 members · 8 devices</small></span><span class="chevron">⌄</span></div>
+      <div class="nav-label">WORKSPACE</div>
+      <nav id="mainNav">
+        <button class="nav-item active" data-screen="dashboard"><span>▦</span> Overview</button>
+        <button class="nav-item" data-screen="schedule"><span>◷</span> Household schedule</button>
+        <button class="nav-item" data-screen="conflicts"><span>◇</span> AI conflicts <em class="nav-count">1</em></button>
+        <button class="nav-item" data-screen="suggestions"><span>✧</span> Suggestions</button>
+        <button class="nav-item" data-screen="review"><span>☷</span> Review changes</button>
+        <button class="nav-item" data-screen="explanation"><span>ⓘ</span> Why this suggestion?</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <button class="nav-item" data-screen="preferences"><span>⚙</span> AI preferences</button>
+        <div class="profile"><div class="avatar">DG</div><span><b>Drishya G.</b><small>Household admin</small></span><span class="chevron">•••</span></div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar"><div class="mobile-brand"><span class="brand-mark">A</span> adaptivehome</div><div class="breadcrumb">Maple Residence <span>/</span> <b id="crumb">Overview</b></div><div class="top-actions"><span class="live-dot"></span><span class="top-status">Prototype mode</span><button class="icon-button" title="Notifications">♧</button><div class="avatar small-avatar">DG</div></div></header>
+      <div class="content-wrap">
+        <section class="screen active" id="dashboard">
+          <div class="page-heading"><div><div class="eyebrow">SATURDAY, NOVEMBER 28</div><h1>Your home, in sync.</h1><p class="subheading">A calmer way to coordinate everyday routines.</p></div><button class="primary-button" id="detectBtn">✧ Detect routine conflicts</button></div>
+          <div class="welcome-banner"><div><span class="banner-kicker">ADAPTIVE HOME INTELLIGENCE</span><h2>Good evening, Drishya.</h2><p>Your household has one routine that may overlap with a planned activity.</p><button class="text-button" data-go="conflicts">Review AI insight <span>→</span></button></div><div class="banner-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="house-symbol">⌂</div><span class="spark s1">✦</span><span class="spark s2">✧</span></div></div>
+          <div class="section-title"><div><h2>At a glance</h2><p>Current household status</p></div><span class="muted-tag">DEMO DATA</span></div>
+          <div class="stats-grid">
+            <article class="stat-card"><span class="stat-icon">⌂</span><span class="stat-label">HOME STATUS</span><strong>Occupied</strong><small><i class="green-dot"></i> 2 members at home</small></article>
+            <article class="stat-card"><span class="stat-icon">◉</span><span class="stat-label">CONNECTED DEVICES</span><strong>8 <small>devices</small></strong><small>6 active · 2 standby</small></article>
+            <article class="stat-card"><span class="stat-icon">◷</span><span class="stat-label">UPCOMING ROUTINES</span><strong>3 <small>today</small></strong><small>Next routine at 7:00 PM</small></article>
+            <article class="stat-card"><span class="stat-icon">✧</span><span class="stat-label">AI INSIGHTS</span><strong id="insightCount">1 <small>to review</small></strong><small>One possible schedule overlap</small></article>
+          </div>
+          <div class="dashboard-grid">
+            <article class="panel"><div class="panel-heading"><div><h3>Today's routine timeline</h3><p>Planned automations for your home</p></div><button class="subtle-button" data-go="schedule">View schedule →</button></div><div class="timeline"><div class="time-row"><span>06:30 AM</span><i class="timeline-dot"></i><div><b>Morning start</b><small>Bedroom lights · 60% brightness</small></div><span class="status-pill done">Completed</span></div><div class="time-row"><span>08:00 AM</span><i class="timeline-dot"></i><div><b>Out for the day</b><small>Switch off selected devices</small></div><span class="status-pill done">Completed</span></div><div class="time-row highlighted"><span>07:00 PM</span><i class="timeline-dot"></i><div><b>Evening comfort</b><small>Living room lights · AC · TV standby</small></div><span class="status-pill attention">Review</span></div></div></article>
+            <article class="panel members-panel"><div class="panel-heading"><div><h3>Household members</h3><p>Shared home, individual rhythms</p></div><span class="muted-tag">3 MEMBERS</span></div><div class="member-row"><div class="member-avatar lavender">DG</div><div><b>Drishya</b><small>Design work · Living room</small></div><span class="presence">At home</span></div><div class="member-row"><div class="member-avatar peach">A</div><div><b>Arun</b><small>Study time · Living room</small></div><span class="presence">At home</span></div><div class="member-row"><div class="member-avatar mint">M</div><div><b>Meera</b><small>Out until 8:30 PM</small></div><span class="away">Away</span></div></article>
+          </div>
+          <div class="demo-note">This is an interactive concept prototype. Household members, devices and schedules are illustrative demo data—not connected to real smart-home hardware.</div>
+        </section>
+
+        <section class="screen" id="schedule">
+          <div class="page-heading"><div><div class="eyebrow">HOUSEHOLD COORDINATION</div><h1>Household schedule</h1><p class="subheading">See how individual activities and shared routines fit together.</p></div><button class="secondary-button" id="resetDemo">↺ Reset demo</button></div>
+          <div class="panel"><div class="panel-heading"><div><h3>Saturday · November 28</h3><p>Illustrative availability and shared-space use</p></div><span class="muted-tag">EVENING VIEW</span></div><div class="schedule-table"><div class="schedule-head"><span>MEMBER / ROUTINE</span><span>6 PM</span><span>7 PM</span><span>8 PM</span><span>9 PM</span></div><div class="schedule-line"><b><span class="member-avatar lavender tiny">DG</span> Drishya</b><span class="schedule-block work">Design work</span><span></span><span></span><span></span></div><div class="schedule-line"><b><span class="member-avatar peach tiny">A</span> Arun</b><span></span><span class="schedule-block study">Study session</span><span class="schedule-block study">Study session</span><span></span></div><div class="schedule-line"><b><span class="member-avatar mint tiny">M</span> Meera</b><span class="schedule-block away-block">Away</span><span class="schedule-block away-block">Away</span><span class="schedule-block away-block">Away</span><span></span></div><div class="schedule-line"><b>Automation</b><span></span><span class="schedule-block routine">Evening comfort</span><span></span><span></span></div></div><div class="inline-insight"><span class="insight-icon">✧</span><div><b>Potential overlap at 7:00 PM</b><p>The living-room evening routine may run during Arun's planned study session.</p></div><button class="text-button" data-go="conflicts">View conflict →</button></div></div>
+        </section>
+
+        <section class="screen" id="conflicts">
+          <div class="page-heading"><div><div class="eyebrow">AI ROUTINE CHECK</div><h1>Potential conflict detected</h1><p class="subheading">A suggestion to review—not an automatic change.</p></div><span class="status-pill attention large-pill">1 needs review</span></div>
+          <div class="conflict-card"><div class="conflict-top"><span class="conflict-icon">!</span><span class="eyebrow">EVENING COMFORT · 7:00 PM</span><span class="status-pill attention">Possible overlap</span></div><h2>Your evening routine may interrupt an ongoing study session.</h2><p class="conflict-copy">Arun has marked the living room as occupied for study time until 8:00 PM. The scheduled routine changes the room lighting and air conditioning at 7:00 PM.</p><div class="conflict-details"><div><small>ROOM</small><b>Living room</b></div><div><small>ACTIVITY</small><b>Study session</b></div><div><small>ROUTINE TIME</small><b>7:00 PM</b></div></div><div class="conflict-actions"><button class="primary-button" data-go="suggestions">See suggested alternatives →</button><button class="secondary-button" id="keepRoutine">Keep current routine</button></div></div>
+          <div class="privacy-note"><span>ⓘ</span><p><b>Your household stays in control.</b> This prototype uses only the sample availability shown here. In a real product, members would choose what schedule information to share.</p></div>
+        </section>
+
+        <section class="screen" id="suggestions">
+          <div class="page-heading"><div><div class="eyebrow">AI-ASSISTED OPTIONS</div><h1>Explore alternatives</h1><p class="subheading">Choose what works for the people sharing this space.</p></div><span class="ai-chip">✧ AI SUGGESTIONS · DEMO</span></div>
+          <div class="suggestion-list">
+            <label class="suggestion-card selected"><input type="radio" name="choice" value="delay" checked><span class="option-number">01</span><div class="option-content"><span class="recommended">RECOMMENDED OPTION</span><h3>Delay the living-room changes</h3><p>Move the lighting and AC adjustments to 8:00 PM, after the planned study session.</p><div class="option-meta"><span>◷ 1 hour later</span><span>⌂ Living room only</span></div></div><span class="radio-mark"></span></label>
+            <label class="suggestion-card"><input type="radio" name="choice" value="lights"><span class="option-number">02</span><div class="option-content"><h3>Adjust lighting only</h3><p>Keep the current timing, but maintain the study-friendly lighting level and delay the AC change.</p><div class="option-meta"><span>◷ 7:00 PM</span><span>✧ Partial adjustment</span></div></div><span class="radio-mark"></span></label>
+            <label class="suggestion-card"><input type="radio" name="choice" value="keep"><span class="option-number">03</span><div class="option-content"><h3>Keep the routine unchanged</h3><p>Continue with the existing automation. No schedule changes will be made.</p><div class="option-meta"><span>◷ 7:00 PM</span><span>✓ No changes</span></div></div><span class="radio-mark"></span></label>
+          </div>
+          <div class="bottom-actions"><span class="helper-text">You can review every device action before approving.</span><button class="primary-button" data-go="review">Review selected option →</button></div>
+        </section>
+
+        <section class="screen" id="review">
+          <div class="page-heading"><div><div class="eyebrow">YOUR APPROVAL REQUIRED</div><h1>Review routine changes</h1><p class="subheading">Nothing changes until you approve it.</p></div><span class="status-pill attention">Pending approval</span></div>
+          <div class="panel review-panel"><div class="panel-heading"><div><h3 id="reviewTitle">Delay the living-room changes</h3><p id="reviewDescription">Proposed timing adjustment for Evening comfort</p></div><span class="ai-chip">AI PROPOSAL</span></div><div class="change-row"><div class="device-icon">☼</div><div><b>Living room lights</b><small>Brightness adjustment</small></div><div class="change-values"><del>7:00 PM</del><strong id="lightTime">8:00 PM</strong></div></div><div class="change-row"><div class="device-icon">❄</div><div><b>Air conditioning</b><small>Comfort setting</small></div><div class="change-values"><del>7:00 PM</del><strong id="acTime">8:00 PM</strong></div></div><div class="review-explain"><span>✧</span><p id="reviewReason">Both changes are delayed until the planned study session ends.</p></div><div class="review-buttons"><button class="secondary-button" data-go="suggestions">← Change option</button><button class="secondary-button" id="editChoice">Edit details</button><button class="primary-button" id="approveBtn">Approve this change</button></div><p class="approval-message" id="approvalMessage" aria-live="polite"></p></div>
+        </section>
+
+        <section class="screen" id="explanation">
+          <div class="page-heading"><div><div class="eyebrow">TRANSPARENCY & TRUST</div><h1>Why this suggestion?</h1><p class="subheading">Understand what the prototype considered before suggesting a change.</p></div><span class="ai-chip">✧ EXPLAINABLE AI</span></div>
+          <div class="panel explanation-panel"><div class="explain-hero"><div class="explain-symbol">✧</div><div><span class="eyebrow">SUGGESTION REASONING</span><h2>Designed to reduce a schedule overlap.</h2><p>The demo compares a planned automation with member-approved activity information.</p></div></div><div class="reason-step"><span>01</span><div><b>Schedule information</b><p>Arun's shared-space study session is marked until 8:00 PM.</p></div></div><div class="reason-step"><span>02</span><div><b>Routine information</b><p>Evening comfort is scheduled to change the living room at 7:00 PM.</p></div></div><div class="reason-step"><span>03</span><div><b>Potential overlap</b><p>Both events involve the same room during the 7:00–8:00 PM period.</p></div></div><div class="reason-step"><span>04</span><div><b>Suggested response</b><p>Offer a one-hour delay, a partial adjustment, or the option to keep the original routine.</p></div></div><div class="privacy-note"><span>ⓘ</span><p>This is a rule-based demonstration of a proposed AI workflow. It does not use a live AI model or access personal calendars, microphones, cameras or smart devices.</p></div></div>
+        </section>
+
+        <section class="screen" id="preferences">
+          <div class="page-heading"><div><div class="eyebrow">CONTROL & PRIVACY</div><h1>AI preferences</h1><p class="subheading">Choose how household information may be used in this concept.</p></div><span class="muted-tag">LOCAL DEMO SETTINGS</span></div>
+          <div class="panel preferences-panel"><div class="preference-row"><div><b>Show routine conflict suggestions</b><p>Highlight possible overlaps before a routine runs.</p></div><label class="toggle"><input type="checkbox" checked><span></span></label></div><div class="preference-row"><div><b>Use shared-space availability</b><p>Consider availability that household members choose to share.</p></div><label class="toggle"><input type="checkbox" checked><span></span></label></div><div class="preference-row"><div><b>Learn from my feedback</b><p>Use accepted or rejected suggestions to improve future demo recommendations.</p></div><label class="toggle"><input type="checkbox"><span></span></label></div><div class="preference-row"><div><b>Require approval before changes</b><p>Keep manual approval enabled for every routine adjustment.</p></div><label class="toggle locked"><input type="checkbox" checked disabled><span></span></label></div><div class="privacy-note"><span>⌑</span><p><b>Privacy by design.</b> A real implementation should use clear consent, minimal data sharing, visible explanations and an easy manual override. These switches are illustrative and do not connect to a real service.</p></div></div>
+          <div class="feedback-panel"><div><h3>Help improve this concept</h3><p>Was the explanation of the suggested change clear?</p></div><div class="feedback-buttons"><button class="secondary-button" data-feedback="yes">Yes, clear</button><button class="secondary-button" data-feedback="no">Needs improvement</button></div><p id="feedbackMessage" class="feedback-message" aria-live="polite"></p></div>
+        </section>
+      </div>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
